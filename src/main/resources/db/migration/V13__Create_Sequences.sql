@@ -1,0 +1,5 @@
+-- Create sequences for ID generation
+CREATE SEQUENCE dbo.seq_patient START WITH 1000 INCREMENT BY 1;
+CREATE SEQUENCE dbo.seq_hospital START WITH 1000 INCREMENT BY 1;
+CREATE SEQUENCE dbo.seq_clinic START WITH 1000 INCREMENT BY 1;
+
